@@ -1,5 +1,12 @@
 # 信息图形风格与设计研究仓库
 
+## 完整参考仓库
+
+[浏览完整参考库](https://github.com/fengbaifan/Infographic-Style-Repository/tree/321743a5f0af594bd0f1095592cd015564188bf5) · [本库子模块入口](参考仓库/Infographic-Style-Repository)
+
+此入口锁定参考版本 `321743a5f0af594bd0f1095592cd015564188bf5`，覆盖该版本的全部 93 个文件，包括案例数据、图像、信息轮盘评分表及各专项目录。本库顶层的同主题文件继续按本库编号和方法维护。GitHub 可直接浏览固定版本，首次克隆时使用 `git clone --recurse-submodules https://github.com/20040414hh-cyber/-.git`。已有本地仓库同步 main 后运行 `git submodule update --init --recursive` 获取参考文件。
+
+
 2026-11-24整合双方研究框架。参考仓库采用[固定快照](https://github.com/fengbaifan/Infographic-Style-Repository/tree/111a6b42c7f6da436a5ad1ab82b9a40557f365dc)，本库保留课件观察、源码分析、方法标签与主题设计流程。
 
 ## 00 全库设计链路入口
