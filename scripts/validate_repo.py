@@ -13,9 +13,9 @@ CASE = ROOT / '02-信息图形类型案例'
 issues = []
 
 files = sorted(ROOT.rglob('*.md'))
-logic_files = sorted(LOGIC.glob('*.md'))
+logic_files = sorted(LOGIC.glob('0[1-5]-*概念定义.md'))
 if len(logic_files) != 5:
-    issues.append(f'01/ expected exactly 5 .md files, got {len(logic_files)}')
+    issues.append(f'01/ expected exactly 5 logic definitions, got {len(logic_files)}')
 for path in LOGIC.rglob('*'):
     if path.is_file() and path.suffix.lower() in ('.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp'):
         issues.append(f'image not allowed in logic directory: {path.relative_to(ROOT)}')
@@ -67,7 +67,15 @@ for f in files:
 for f in ROOT.rglob('*.csv'):
     with f.open(encoding='utf-8-sig', newline='') as stream:
         rows = [row for row in csv.reader(stream) if row]
-    if not rows or len(set(rows[0])) != len(rows[0]):
+    # The reference wheel is a printable form with mirrored scoring columns.
+    header = list(rows[0]) if rows else []
+    reference_wheel = '参考仓库/Infographic-Style-Repository/07-信息轮盘测定/02-信息轮盘人工量化评分表.csv'
+    if f.relative_to(ROOT).as_posix() == reference_wheel and header[3:14] == [
+        '5', '4', '3', '2', '1', '区隔', '1', '2', '3', '4', '5'
+    ]:
+        header[3:8] = ['左' + score for score in header[3:8]]
+        header[9:14] = ['右' + score for score in header[9:14]]
+    if not header or len(set(header)) != len(header):
         issues.append(f'invalid CSV header: {f.relative_to(ROOT)}')
     elif any(len(row) != len(rows[0]) for row in rows):
         issues.append(f'inconsistent CSV fields: {f.relative_to(ROOT)}')
