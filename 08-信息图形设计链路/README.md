@@ -26,3 +26,7 @@
 参考来源为[对方固定版本的跨系统链路](https://github.com/fengbaifan/Infographic-Style-Repository/blob/321743a5f0af594bd0f1095592cd015564188bf5/00-信息图形设计链路/01-跨系统配合链路.md)、[九阶段规范](https://github.com/fengbaifan/Infographic-Style-Repository/blob/321743a5f0af594bd0f1095592cd015564188bf5/00-信息图形设计链路/02-九阶段设计流程规范.md)、[资产前置原则](https://github.com/fengbaifan/Infographic-Style-Repository/blob/321743a5f0af594bd0f1095592cd015564188bf5/00-信息图形设计链路/03-设计规范与数字资产前置原则.md)、[六轮学生引导](https://github.com/fengbaifan/Infographic-Style-Repository/blob/321743a5f0af594bd0f1095592cd015564188bf5/00-信息图形设计链路/04-网页版大模型案例分析学生引导.md)和[V4案例职责](https://github.com/fengbaifan/Infographic-Style-Repository/blob/321743a5f0af594bd0f1095592cd015564188bf5/02-信息图形类型案例/案例录入与知识回写规范.md)。以上链接固定于321743a5f0af594bd0f1095592cd015564188bf5。
 
 本库重新归纳并适配原有目录，未复制第三方大段文档或代码。参考库的几何保证、绝对化效果评价与未注明来源的认知阈值不作为已证实结论。07 VSCF原文件和接口保持不变。
+
+## 与00的分工
+
+[00总入口](../00-信息图形设计链路/01-跨系统配合链路.md)提供跨系统概览、九阶段方法、资产原则与学习引导；本目录继续维护具体调度、交接与八阶段执行细则。九阶段资产制作及终测分别对应本库08A、08B，详见[阶段映射](../00-信息图形设计链路/02-九阶段设计流程规范.md)。项目成果仍存99，不在00或08建立具体项目副本。
