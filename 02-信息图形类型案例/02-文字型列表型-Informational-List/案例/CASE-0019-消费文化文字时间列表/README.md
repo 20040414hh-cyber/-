@@ -2,7 +2,7 @@
 
 ![消费文化演变文字型信息图，用户提供的参考图](参考图.png)
 
-> 用户提供的参考图，用于视觉研究。作品来源、作者及授权状态待核；图中署名与内容以原图为准。
+> 作者：Holly Cargill。帕森斯设计学院战略设计与管理硕士项目于 2017 年 10 月 27 日介绍此作品：[学校作品页面](https://sds.parsons.edu/designmanagement/uncategorized/conspicuous-consumerism-timeline-by-holly-cargill/)。使用许可及图中历史资料仍待核。
 
 ## 图示：信息如何组织
 
