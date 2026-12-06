@@ -11,3 +11,8 @@
 | 案例 | 本目录中的图片 | 说明 |
 | --- | --- | --- |
 | [CASE-0014-摄影嵌入图表](CASE-0014-%E6%91%84%E5%BD%B1%E5%B5%8C%E5%85%A5%E5%9B%BE%E8%A1%A8/README.md) | [查看图片](CASE-0014-%E6%91%84%E5%BD%B1%E5%B5%8C%E5%85%A5%E5%9B%BE%E8%A1%A8/CASE-0014-%E8%AF%BE%E4%BB%B6%E5%9B%BE%E4%BE%8B.webp) | 图片与案例同目录 |
+
+
+## 用户提供的新增案例
+
+- [CASE-0038 AGLC TODAY：企业现状与发展](CASE-0038-AGLC企业现状与发展/README.md) · [图片](CASE-0038-AGLC企业现状与发展/用户提供参考图.jpg)
