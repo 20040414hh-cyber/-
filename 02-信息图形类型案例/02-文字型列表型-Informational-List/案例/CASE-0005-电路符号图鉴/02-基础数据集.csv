@@ -1,0 +1,4 @@
+record_id,symbol_label,evidence_status
+1,"Wires",图面可辨
+2,"Connected Wires",图面可辨
+3,"Unconnected Wires",图面可辨
