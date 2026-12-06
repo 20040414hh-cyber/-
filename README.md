@@ -1,5 +1,7 @@
 # 信息图形风格与设计研究仓库
 
+[参考库 013bf1d 更新对照与案例保全指南](参考库更新与案例保全指南.md)：新版方法与本库目录的对应及既有案例处理原则。
+
 ## 完整参考仓库
 
 [浏览完整参考库](https://github.com/fengbaifan/Infographic-Style-Repository/tree/321743a5f0af594bd0f1095592cd015564188bf5) · [本库子模块入口](参考仓库/Infographic-Style-Repository)
