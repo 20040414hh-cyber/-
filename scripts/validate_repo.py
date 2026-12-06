@@ -70,7 +70,7 @@ for f in ROOT.rglob('*.csv'):
     # The reference wheel is a printable form with mirrored scoring columns.
     header = list(rows[0]) if rows else []
     reference_wheel = '参考仓库/Infographic-Style-Repository/07-信息轮盘测定/02-信息轮盘人工量化评分表.csv'
-    if f.relative_to(ROOT).as_posix() == reference_wheel and header[3:14] == [
+    if (f.relative_to(ROOT).as_posix() == reference_wheel or (f.is_relative_to(ROOT / '参考仓库/Infographic-Style-Repository') and f.name == '08-信息轮盘模型试评.csv')) and header[3:14] == [
         '5', '4', '3', '2', '1', '区隔', '1', '2', '3', '4', '5'
     ]:
         header[3:8] = ['左' + score for score in header[3:8]]
