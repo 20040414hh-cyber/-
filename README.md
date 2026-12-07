@@ -1,13 +1,22 @@
 # 信息图形风格与设计研究仓库
 
+[参考库 013bf1d 更新对照与案例保全指南](参考库更新与案例保全指南.md)：新版方法与本库目录的对应及既有案例处理原则。
+
 ## 完整参考仓库
 
-[浏览完整参考库](https://github.com/fengbaifan/Infographic-Style-Repository/tree/321743a5f0af594bd0f1095592cd015564188bf5) · [本库子模块入口](参考仓库/Infographic-Style-Repository)
+[浏览完整参考库](https://github.com/fengbaifan/Infographic-Style-Repository/tree/013bf1dfa7b057f674afe559116db695df2c7d24) · [本库子模块入口](参考仓库/Infographic-Style-Repository)
 
-此入口锁定参考版本 `321743a5f0af594bd0f1095592cd015564188bf5`，覆盖该版本的全部 93 个文件，包括案例数据、图像、信息轮盘评分表及各专项目录。本库顶层的同主题文件继续按本库编号和方法维护。GitHub 可直接浏览固定版本，首次克隆时使用 `git clone --recurse-submodules https://github.com/20040414hh-cyber/-.git`。已有本地仓库同步 main 后运行 `git submodule update --init --recursive` 获取参考文件。
+此入口锁定参考版本 `013bf1dfa7b057f674afe559116db695df2c7d24`，包括案例数据、图像、信息轮盘评分表及各专项目录。本库顶层的同主题文件继续按本库编号和方法维护。GitHub 可直接浏览固定版本，首次克隆时使用 `git clone --recurse-submodules https://github.com/20040414hh-cyber/-.git`。已有本地仓库同步 main 后运行 `git submodule update --init --recursive` 获取参考文件。
 
 
 2026-11-24整合双方研究框架。参考仓库采用[固定快照](https://github.com/fengbaifan/Infographic-Style-Repository/tree/111a6b42c7f6da436a5ad1ab82b9a40557f365dc)，本库保留课件观察、源码分析、方法标签与主题设计流程。
+
+## 新版系统与原有链路
+
+- [00 新版系统对照与回写](00-信息图形设计链路/06-新版系统对照与回写.md)：五类判型、案例、数据、设计与评估的对应关系。
+- [08 视觉编码与设计系统](08-视觉编码与设计系统/README.md)：字段映射、色彩、字体、版式与检查。
+- [09 视觉叙事与隐喻架构](09-视觉叙事与隐喻架构/README.md)：叙事路径、骨架、隐喻与图文分工。
+- [原有 08 设计链路](08-信息图形设计链路/README.md)：继续维护本库的跨系统调度与八阶段执行，不与视觉编码目录混同。
 
 ## 00 全库设计链路入口
 
@@ -70,3 +79,7 @@ CASE-0001—0016来自用户课件缩略图观察，分析中保留待核事项�
 - [案例模板](02-信息图形类型案例/案例分析模板.md)与[维护规范](02-信息图形类型案例/案例录入与知识回写规范.md)：稳定ID、分类理由和分项证据。
 
 本轮新增方法属于工作规范，尚未产生真实项目验证或人工评分。来源与适配限制见[08说明](08-信息图形设计链路/README.md)。
+
+## 信息可视化课程作业
+
+[课程作业流程与原评分表](课程作业/README.md)：提交 3 个待教师审核的选题和 2 张完整评估表；本阶段不要求绘制或提交信息图。

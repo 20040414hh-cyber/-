@@ -15,3 +15,6 @@
 - **已核实内容**：5W Infographics 确认作品为 National Geographic 制作，并由较早的《50 Years of Exploration》更新而来；[美国国家科学院网站转载图](https://sites.nationalacademies.org/cs/groups/ssbsite/documents/webpage/ssb_185049.pdf#page=2)可对照图面，图注说明收录截至 2012 年底发射的任务。底部为以十亿英里为单位的距离标尺。
 - **待核内容**：各任务数量及统计口径、每条轨迹的精确编码、原始数据表及公开转载许可。
 - **数据时间点**：任务收录截至 2012 年底；图中未来任务描述属于当时的预测。
+
+
+[查看分项案例分析与来源](00-案例概览与原图来源.md)。本次保留旧版研究记录与原图；未能证实的数据仍待核。
